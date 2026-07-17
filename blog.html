@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog — Koko Iminabo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="b-bracket">[</span>Koko Iminabo<span class="b-bracket">]</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="blog.html" aria-current="page">My Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="frame">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <div class="photo-slot">
+          <!-- Replace this with: <img src="your-photo-blog.jpg" alt="Koko Iminabo"> -->
+           <img src="PNG3.png" alt="">
+          
+        </div>
+      </div>
+      <div>
+        <span class="section-num">[ 04 ]</span>
+        <h2 class="h-title">My Blog</h2>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="post-grid">
+
+        <article class="post-card">
+          <div class="frame">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <div class="photo-slot">
+              <img src="png9.jpg" alt="">
+              
+            </div>
+          </div>
+          <p class="post-meta">JULY 2026 &nbsp;·&nbsp; DATA ANALYSIS</p>
+          <h3>From Syntax Trees to Data Trees</h3>
+          <p>What analyzing sentence structure taught me about analyzing data — and why "structure" turned out to be the same skill all along.</p>
+          <a class="read" href="#">Read post →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="frame">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <div class="photo-slot">
+              <img src="png11.jpg" alt="">
+              
+            </div>
+          </div>
+          <p class="post-meta">JUNE 2026 &nbsp;·&nbsp; PYTHON</p>
+          <h3>Building My First Tkinter Calculator</h3>
+          <p>Notes from building a small GUI calculator in Python — the bugs, the fixes, and what finally clicked.</p>
+          <a class="read" href="#">Read post →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="frame">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <div class="photo-slot">
+              <img src="png5.jpg" alt="">
+              
+          </div>
+          <p class="post-meta">MAY 2026 &nbsp;·&nbsp; CAREER</p>
+          <h3>Switching Fields Without Starting Over</h3>
+          <p>How a background in linguistics turned out to be an asset, not a detour, on the way into data analysis.</p>
+          <a class="read" href="#">Read post →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <span class="section-num">[ CONTACT ]</span>
+    <h2 class="h-title">Send me an email</h2>
+    <p class="contact-sub">Have a role, a project, or a question? Fill in the form and it will open directly in your email app, addressed to me.</p>
+
+    <form class="contact-form" action="mailto:youremail@example.com" method="post" enctype="text/plain">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="field full">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject">
+      </div>
+      <div class="field full">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <div class="field full">
+        <button class="send-btn" type="submit">Send Email</button>
+      </div>
+    </form>
+
+    <p class="contact-note"></p>
+
+    <div class="footer-bottom">
+      <span>© 2026 Koko Iminabo</span>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

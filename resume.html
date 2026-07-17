@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume — Koko Iminabo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="b-bracket">[</span>Koko Iminabo<span class="b-bracket">]</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resume.html" aria-current="page">Resume</a></li>
+      <li><a href="blog.html">My Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="frame">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <div class="photo-slot">
+          <!-- Replace this with: <img src="your-photo-resume.jpg" alt="Koko Iminabo"> -->
+           <img src="PNG1.png" alt="">
+          
+        </div>
+      </div>
+      <div>
+        <span class="section-num">[ 03 ]</span>
+        <h2 class="h-title">Resume</h2>
+        <div class="download-row">
+          <a class="btn" href="#">Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+
+      <div class="resume-block">
+        <h3>Experience</h3>
+        <div class="entry">
+          <div class="when">Virtual Internship</div>
+          <div class="what">
+            <h4>Data Analyst — J.P. Morgan</h4>
+            <p>Forage virtual internship covering data-driven decision-making and analytical workflows used in financial services.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">Virtual Internship</div>
+          <div class="what">
+            <h4>Data Analyst — Tata Consultancy Services</h4>
+            <p>Applied structured problem-solving and data analysis methods in a simulated enterprise environment.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">Virtual Internship</div>
+          <div class="what">
+            <h4>Data Analyst — Quantium</h4>
+            <p>Worked through retail analytics tasks, from data cleaning to drawing commercial insight from customer data.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-block">
+        <h3>Education</h3>
+        <div class="entry">
+          <div class="when">Niger Delta University</div>
+          <div class="what">
+            <h4>B.A. English &amp; Literary Studies</h4>
+            <p>Includes graduate research analyzing syntactic structure across multiple languages.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">Niger Delta University</div>
+          <div class="what">
+            <h4>HSE Diploma</h4>
+            <p>Health, Safety and Environment diploma.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-block">
+        <h3>Certifications</h3>
+        <div class="entry">
+          <div class="when">Simplilearn</div>
+          <div class="what">
+            <h4>Data Analytics, SQL, Python, R, Machine Learning</h4>
+            <p>Multiple completed certifications covering the core data analysis toolkit.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-block">
+        <h3>Skills</h3>
+        <div class="skill-grid">
+          <span class="tag">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">R</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Data Cleaning</span>
+          <span class="tag">Data Visualization</span>
+          <span class="tag">Excel / Sheets</span>
+          <span class="tag">Jupyter Notebook</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <span class="section-num">[ CONTACT ]</span>
+    <h2 class="h-title">Send me an email</h2>
+    <p class="contact-sub">Have a role, a project, or a question? Fill in the form and it will open directly in your email app, addressed to me.</p>
+
+    <form class="contact-form" action="mailto:youremail@example.com" method="post" enctype="text/plain">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="field full">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject">
+      </div>
+      <div class="field full">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <div class="field full">
+        <button class="send-btn" type="submit">Send Email</button>
+      </div>
+    </form>
+
+    <p class="contact-note">.</p>
+
+    <div class="footer-bottom">
+      <span>© 2026 Koko Iminabo</span>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
